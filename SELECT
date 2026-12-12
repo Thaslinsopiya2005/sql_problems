@@ -1,0 +1,80 @@
+
+-- LEVEL 6: SQL SELECT STATEMENT
+
+-- 1. CREATE DATABASE
+CREATE DATABASE SelectPracticeDB;
+
+-- 2. USE DATABASE
+USE SelectPracticeDB;
+
+-- 3. CREATE TABLE
+CREATE TABLE Employees (
+    emp_id INT PRIMARY KEY,
+    emp_name VARCHAR(50),
+    department VARCHAR(30),
+    age INT,
+    salary INT,
+    city VARCHAR(30)
+);
+
+-- 4. INSERT VALUES
+INSERT INTO Employees VALUES
+(1, 'Arun', 'ECE', 22, 25000, 'Chennai'),
+(2, 'Priya', 'CSE', 23, 35000, 'Coimbatore'),
+(3, 'Kumar', 'EEE', 24, 30000, 'Madurai'),
+(4, 'Divya', 'ECE', 21, 20000, 'Chennai'),
+(5, 'Rahul', 'CSE', 25, 40000, 'Salem'),
+(6, 'Meena', 'IT', 22, 28000, 'Trichy');
+
+-- 5. SELECT ALL COLUMNS
+SELECT * FROM Employees;
+
+-- 6. SELECT PARTICULAR COLUMN
+SELECT emp_name FROM Employees;
+
+-- 7. SELECT MULTIPLE COLUMNS
+SELECT emp_name, salary FROM Employees;
+
+-- 8. SELECT WITH WHERE
+SELECT * FROM Employees
+WHERE department = 'ECE';
+
+-- 9. SELECT WITH AND
+SELECT * FROM Employees
+WHERE department = 'ECE' AND salary > 20000;
+
+-- 10. SELECT WITH OR
+SELECT * FROM Employees
+WHERE department = 'CSE' OR department = 'IT';
+
+-- 11. SELECT WITH DISTINCT
+SELECT DISTINCT department FROM Employees;
+
+-- 12. SELECT WITH ORDER BY ASC
+SELECT * FROM Employees
+ORDER BY salary ASC;
+
+-- 13. SELECT WITH ORDER BY DESC
+SELECT * FROM Employees
+ORDER BY salary DESC;
+
+-- 14. SELECT WITH BETWEEN
+SELECT * FROM Employees
+WHERE salary BETWEEN 25000 AND 35000;
+
+-- 15. SELECT WITH IN
+SELECT * FROM Employees
+WHERE department IN ('ECE', 'CSE');
+
+-- 16. SELECT WITH LIKE
+SELECT * FROM Employees
+WHERE emp_name LIKE 'A%';
+
+-- 17. SELECT WITH LIMIT
+SELECT * FROM Employees
+LIMIT 3;
+
+-- 18. SELECT WITH ALIAS
+SELECT emp_name AS Employee_Name,
+salary AS Monthly_Salary
+FROM Employees;
