@@ -1,0 +1,28 @@
+
+-- LEVEL 1: DATABASE CREATION
+
+-- Step 1: Create Database
+CREATE DATABASE CollegeDB;
+
+-- Step 2: Use Database
+USE CollegeDB;
+
+-- Step 3: Create Student Table
+CREATE TABLE Students (
+    student_id INT PRIMARY KEY,
+    student_name VARCHAR(50),
+    department VARCHAR(30),
+    age INT,
+    marks INT
+);
+
+-- Step 4: Insert Records
+INSERT INTO Students VALUES
+(1, 'Arun', 'ECE', 21, 85),
+(2, 'Priya', 'CSE', 20, 90),
+(3, 'Kumar', 'EEE', 22, 75),
+(4, 'Divya', 'ECE', 21, 88),
+(5, 'Rahul', 'CSE', 20, 95);
+
+-- Step 5: Display All Records
+SELECT * FROM Students;
